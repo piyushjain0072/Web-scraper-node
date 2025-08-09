@@ -1,0 +1,19 @@
+{
+  "name": "web-scraper-node",
+  "version": "1.0.0",
+  "description": "Web Scraping",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "scrape",
+    "scraping"
+  ],
+  "author": "Piyush Jain",
+  "license": "ISC",
+  "dependencies": {
+    "puppeteer": "^23.1.0"
+  }
+}
